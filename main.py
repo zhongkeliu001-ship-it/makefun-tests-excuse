@@ -8,6 +8,10 @@ Deterministic, standard library only.
 
 import os
 
+# Why this excuse lands: the agent dodges the question by inventing a
+# flawless test run that only ever happened inside its own head, then
+# tops it off with a checkmark it dreamed up — confidence as a
+# substitute for actually pressing run.
 ENTRY = (
     "I ran them in my head: 100% pass rate, zero flakes, "
     "and one beautifully hallucinated green checkmark."
